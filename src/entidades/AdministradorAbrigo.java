@@ -2,7 +2,7 @@ package entidades;
 
 import gestao.GestaoAnimais;
 import gestao.GestaoUsuarios;
-import principal.Menu;
+import menus.MenuAdministradorAbrigo;
 
 
 import java.util.ArrayList;
@@ -15,7 +15,7 @@ public class AdministradorAbrigo extends Usuario {
 
     @Override
     public void exibirMenu() {
-        Menu.exibirMenuAdministradorAbrigo(this);
+        MenuAdministradorAbrigo.exibirMenuAdministradorAbrigo(this);
     }
 
     @Override

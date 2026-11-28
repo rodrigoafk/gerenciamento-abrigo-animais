@@ -3,7 +3,7 @@ package entidades;
 import excecoes.AnimalIndisponivelException;
 import excecoes.HistoricoParticipacoesVazioException;
 import gestao.GestaoAnimais;
-import principal.Menu;
+import menus.MenuVoluntario;
 
 import java.util.ArrayList;
 
@@ -37,7 +37,7 @@ public class Voluntario extends Usuario {
 
     @Override
     public void exibirMenu() {
-        Menu.exibirMenuVoluntario(this);
+        MenuVoluntario.exibirMenuVoluntario(this);
 
     }
 

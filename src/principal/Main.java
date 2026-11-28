@@ -1,7 +1,10 @@
 package principal;
 
+import menus.MenuInicial;
+
+
 public class Main {
     public static void main(String args[]) {
-        Menu.menuInicialUsuario();
+        MenuInicial.menuInicialUsuario();
     }
 }

@@ -1,7 +1,7 @@
 package entidades;
 
 import gestao.GestaoAnimais;
-import principal.Menu;
+import menus.MenuVeterinario;
 
 import java.util.ArrayList;
 
@@ -13,7 +13,7 @@ public class Veterinario extends Usuario {
 
     @Override
     public void exibirMenu() {
-        Menu.exibirMenuVeterinario(this);
+        MenuVeterinario.exibirMenuVeterinario(this);
     }
 
     @Override

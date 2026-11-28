@@ -1,7 +1,7 @@
 package entidades;
 
 import gestao.GestaoAnimais;
-import principal.Menu;
+import menus.MenuAdotante;
 
 import java.util.ArrayList;
 
@@ -12,7 +12,7 @@ public class Adotante extends Usuario {
 
     @Override
     public void exibirMenu() {
-        Menu.exibirMenuAdotante(this);
+        MenuAdotante.exibirMenuAdotante(this);
     }
 
     @Override
